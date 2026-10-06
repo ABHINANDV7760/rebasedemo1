@@ -1,2 +1,3 @@
 learning git 
+hello 
 I am stashing to hello.txt
